@@ -1,0 +1,31 @@
+command /ability:
+    trigger:
+        set {_menu} to chest inventory with 3 rows named "&c&lChoose Your ability!"
+        set slot 11 of {_menu} to cake named "&aSpeed"
+        set slot 13 of {_menu} to milk bucket named "&bJump"
+        set slot 15 of {_menu} to cookie named "&cStrength"
+        open {_menu} to player
+
+
+on inventory click:
+    if name of event-inventory is "&c&lChoose Your ability!":
+        if clicked inventory is event-inventory:
+            cancel event
+
+            if clicked slot is 11:
+                apply speed 1 to player for 30 seconds
+                play sound "entity.player.levelup" to player
+                send "&2&lYour ability is Speed!" to player
+                close player's inventory
+
+            else if clicked slot is 13:
+                apply jump boost 1 to player for 30 seconds
+                play sound "entity.player.levelup" to player
+                send "&b&lYour ability is Jump!" to player
+                close player's inventory
+
+            else if clicked slot is 15:
+                apply strength 1 to player for 30 seconds
+                play sound "entity.player.levelup" to player
+                send "&c&lYour ability is Strength!" to player
+                close player's inventory
