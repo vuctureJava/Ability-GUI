@@ -1,9 +1,6 @@
 # ⚡ AbilityGUI
 
 AbilityGUI is a simple and clean **ability selection GUI** made with **Skript** for Minecraft servers. It allows players to open a GUI using `/ability` and choose between **Speed**, **Strength**, and **Jump Boost** without needing to use commands or manage potion effects manually.
-
-Created by **vucture**
-
 ---
 
 ## ✨ Features
