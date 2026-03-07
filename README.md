@@ -51,5 +51,3 @@ This project is open-source. You are free to use, modify, and share it, but plea
 ---
 
 ⭐ If you like this project, consider giving it a star on GitHub!
-
-**Made with ❤️ by vucture**
